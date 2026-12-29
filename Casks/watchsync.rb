@@ -1,6 +1,6 @@
 cask "watchsync" do
-  version "0.8.0"
-  sha256 "da8ad8a73181e89a4eb2fb7bb4ffad9570f631ac082b6d1d980a4ad67ad9da4c"
+  version "0.8.1"
+  sha256 "3c23d9ef6c8f871acd96f6de284706051e9fe2c500bbb82ce4d4e4c485937426"
 
   url "https://github.com/actuallyakshat/watchsync/releases/download/v#{version}/WatchSync-#{version}-macos-universal.zip"
   name "WatchSync"
